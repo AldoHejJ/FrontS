@@ -1,0 +1,192 @@
+<div id="mis-publicaciones-screen" class="min-h-screen mis-publicaciones-theme">
+
+    <!-- NIEVE (overlay visual) -->
+    <div class="snow">
+        <span class="snowflake" style="left: 5%;  animation-duration: 7s;  animation-delay: 0s;">❄</span>
+        <span class="snowflake" style="left: 15%; animation-duration: 9s;  animation-delay: 1s;">❅</span>
+        <span class="snowflake" style="left: 25%; animation-duration: 8s;  animation-delay: 2.3s;">❆</span>
+        <span class="snowflake" style="left: 35%; animation-duration: 10s; animation-delay: 0.8s;">❄</span>
+        <span class="snowflake" style="left: 45%; animation-duration: 11s; animation-delay: 3s;">❅</span>
+        <span class="snowflake" style="left: 55%; animation-duration: 7.5s; animation-delay: 1.7s;">❆</span>
+        <span class="snowflake" style="left: 65%; animation-duration: 9.5s; animation-delay: 0.4s;">❄</span>
+        <span class="snowflake" style="left: 75%; animation-duration: 12s; animation-delay: 2.5s;">❅</span>
+        <span class="snowflake" style="left: 85%; animation-duration: 8.5s; animation-delay: 1.2s;">❆</span>
+        <span class="snowflake" style="left: 95%; animation-duration: 10.5s;animation-delay: 3.4s;">❄</span>
+    </div>
+
+    <!-- ====== HEADER + NAVBAR (mismo estilo que Puestos/Publicar) ====== -->
+    <header class="app-header w-full">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo / título -->
+            <div class="flex items-center gap-3">
+                <span class="titulo-navidad">Solidaridad</span>
+            </div>
+
+            <!-- Token + Iconos -->
+            <div class="flex items-center gap-5 text-sm app-header-token">
+                <div class="text-right leading-tight">
+                    <p class="font-semibold">Mi token</p>
+                    <p id="token" class="text-xs">----</p>
+                    </p>
+                </div>
+
+
+                <button class="app-header-icon" onclick="openAuthModal()" title="Iniciar sesión / Registrarse">
+    👤
+  </button>
+                <button class="app-header-icon" onclick="openHelpModal()">?</button>
+
+
+            </div>
+        </div>
+
+        <!-- TABS -->
+        <nav class="flex text-lg font-medium">
+            <button class="px-4 py-2" onclick="load_puestos()">
+                Puestos
+            </button>
+
+            <button class="px-4 py-2" onclick="load_publicar()">
+                Publicar
+            </button>
+
+            <button class="ml-auto px-4 py-2 tab-active" onclick="load_mis_publicaciones()">
+                Mis publicaciones
+            </button>
+
+            <button class="px-4 py-2" onclick="load_mis_pedidos()">
+                Mis pedidos
+            </button>
+
+            <button class="px-4 py-2" onclick="load_ordenes()">
+                Órdenes
+            </button>
+        </nav>
+    </header>
+
+    <!-- ====== CONTENIDO ====== -->
+    <main class="px-6 py-8 space-y-10">
+        <h2 class="text-2xl font-bold">Mis publicaciones</h2>
+
+        <div id="my-publications-list" class="space-y-4">
+
+            <!-- ========== PUBLICACIÓN ========== -->
+            <div class="publication-row publication-card flex items-stretch gap-0" data-id="1">
+                <!-- Imagen -->
+                <div class="pub-image-box">
+                    IMAGEN_PRODUCTO
+                </div>
+
+                <!-- Info + precio + acciones -->
+                <div class="pub-content">
+                    <!-- Nombre y disponibles -->
+                    <div class="pub-main-text">
+                        <p class="pub-name">NOMBRE_PRODUCTO</p>
+                        <p class="pub-stock">DISPONIBLES</p>
+                    </div>
+
+                    <!-- Precio + botones -->
+                    <div class="pub-side">
+                        <span class="pub-price">
+                            $ PRECIO
+                        </span>
+
+                        <div class="pub-actions">
+                            <!-- Editar -->
+                            <button type="button" class="pub-btn pub-btn-edit" onclick="editPublication(this)" title="Editar publicación">
+                                ✏️
+                            </button>
+
+                            <!-- Eliminar -->
+                            <button type="button" class="pub-btn pub-btn-delete" onclick="deletePublication(this)" title="Eliminar publicación">
+                                🗑
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copia el bloque .publication-row para más publicaciones -->
+        </div>
+        <!-- MODAL DE AYUDA -->
+        <div id="help-modal" class="help-modal hidden">
+            <div class="help-card">
+                <h2 class="help-title">Bienvenido</h2>
+                <p class="help-text">
+                    Bienvenido a la página, en este espacio podrás publicar tus productos a la venta para estas festividades, además de que podrás conocer los productos ofrecidos por nuestros compañeros estudiantes. Puedes iniciar sesión en el botón que está en la parte
+                    superior derecha (ícono de usuario) para gestionar tus publicaciones y pedidos.
+                </p>
+
+                <button class="help-close" onclick="closeHelpModal()">Cerrar</button>
+            </div>
+        </div>
+
+        <!-- MODAL LOGIN / REGISTRO (separado del help-modal) -->
+        <div id="auth-modal" class="auth-modal hidden">
+            <div class="auth-card">
+                <!-- Header del modal -->
+                <div class="auth-card-header">
+                    <h2 class="auth-title">Bienvenido</h2>
+                    <button class="auth-close-btn" onclick="closeAuthModal()">✕</button>
+                </div>
+
+                <!-- Tabs -->
+                <div class="auth-tabs">
+                    <button id="auth-tab-login" class="auth-tab auth-tab-active" onclick="showAuthView('login')">
+                        Iniciar sesión
+                    </button>
+                    <button id="auth-tab-register" class="auth-tab" onclick="showAuthView('register')">
+                        Registrarse
+                    </button>
+                </div>
+
+                <!-- Vista: Iniciar sesión -->
+                <div id="auth-view-login" class="auth-view">
+                    <label class="auth-label">
+                        Token
+                        <input type="text" class="auth-input" placeholder="Ingresa tu token">
+                    </label>
+
+                    <button class="auth-primary-btn" type="button">
+                        Entrar
+                    </button>
+                </div>
+
+                <!-- Vista: Registrarse -->
+                <div id="auth-view-register" class="auth-view hidden">
+
+                    <label class="auth-label">
+        Nombre
+        <input type="text" class="auth-input" placeholder="Tu nombre completo">
+    </label>
+
+                    <label class="auth-label">
+        Correo
+        <input type="email" class="auth-input" placeholder="tucorreo@ejemplo.com">
+    </label>
+
+                    <!-- Nuevo campo agregado -->
+                    <label class="auth-label">
+        Número de boleta
+        <input type="text" class="auth-input" placeholder="Tu número de boleta">
+    </label>
+
+                    <button class="auth-primary-btn" type="button">
+        Registrarme
+    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BOTÓN PARA AGREGAR NUEVA PUBLICACIÓN -->
+        <button class="add-btn" onclick="load_publicar()">
+    ➕ Agregar nueva publicación
+</button>
+
+
+
+    </main>
+</div>

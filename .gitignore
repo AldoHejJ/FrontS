@@ -1,0 +1,10 @@
+
+# Files
+tailwind*
+_pywst_config
+
+# OS
+*.DS_Store
+
+# Directories
+.idea

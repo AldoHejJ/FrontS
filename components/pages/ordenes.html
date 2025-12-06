@@ -1,0 +1,194 @@
+<div id="ordenes-screen" class="min-h-screen text-gray-900 ordenes-theme">
+
+
+    <!-- NIEVE (overlay visual) -->
+    <div class="snow">
+        <span class="snowflake" style="left: 5%;  animation-duration: 7s;  animation-delay: 0s;">❄</span>
+        <span class="snowflake" style="left: 15%; animation-duration: 9s;  animation-delay: 1s;">❅</span>
+        <span class="snowflake" style="left: 25%; animation-duration: 8s;  animation-delay: 2.3s;">❆</span>
+        <span class="snowflake" style="left: 35%; animation-duration: 10s; animation-delay: 0.8s;">❄</span>
+        <span class="snowflake" style="left: 45%; animation-duration: 11s; animation-delay: 3s;">❅</span>
+        <span class="snowflake" style="left: 55%; animation-duration: 7.5s; animation-delay: 1.7s;">❆</span>
+        <span class="snowflake" style="left: 65%; animation-duration: 9.5s; animation-delay: 0.4s;">❄</span>
+        <span class="snowflake" style="left: 75%; animation-duration: 12s; animation-delay: 2.5s;">❅</span>
+        <span class="snowflake" style="left: 85%; animation-duration: 8.5s; animation-delay: 1.2s;">❆</span>
+        <span class="snowflake" style="left: 95%; animation-duration: 10.5s;animation-delay: 3.4s;">❄</span>
+    </div>
+
+    <!-- ====== HEADER + NAVBAR ====== -->
+    <header class="w-full app-header">
+        <!-- Top bar -->
+        <div class="flex items-center justify-between px-6 py-4">
+            <h1 class="text-xl font-bold tracking-tight titulo-navidad">Solidaridad</h1>
+
+            <div class="flex items-center gap-5 text-sm">
+                <div class="text-right leading-tight app-header-token">
+                    <p class="font-semibold">Mi token</p>
+                    <p id="token" class="text-xs">----</p>
+
+                </div>
+
+
+                <button class="app-header-icon" onclick="openAuthModal()" title="Iniciar sesión / Registrarse">
+                    👤
+                </button>
+                <button class="app-header-icon" onclick="openHelpModal()">?</button>
+            </div>
+        </div>
+
+        <!-- TABS -->
+        <nav class="flex text-lg font-medium border-t">
+            <button onclick="load_puestos()">Puestos</button>
+            <button onclick="load_publicar()">Publicar</button>
+            <button class="ml-auto" onclick="load_mis_publicaciones()">Mis publicaciones</button>
+            <button onclick="load_mis_pedidos()">Mis pedidos</button>
+            <button class="tab-active" onclick="load_ordenes()">Órdenes</button>
+        </nav>
+    </header>
+
+    <!-- ====== CONTENIDO ====== -->
+    <main class="px-6 py-6 space-y-8 mt-0 pt-4">
+
+        <h2 class="text-2xl font-bold">Órdenes</h2>
+
+        <div id="orders-list" class="space-y-4">
+
+            <!-- ========== ORDEN ========== -->
+            <div class="order-row rounded-xl bg-white overflow-hidden" data-status="open">
+                <div class="flex items-stretch">
+
+                    <!-- Imagen -->
+                    <div class="w-24 h-24 flex justify-center items-center bg-gray-100 text-[10px] text-gray-600 border-r">
+                        IMAGEN_PRODUCTO
+                    </div>
+
+                    <!-- Centro: info producto / solicitante -->
+                    <div class="flex-1 px-4 py-3 flex items-center">
+                        <div>
+                            <p class="font-bold text-lg leading-tight">NOMBRE_PRODUCTO</p>
+                            <p class="font-semibold text-sm leading-tight">CANTIDAD</p>
+
+                            <p class="mt-2 text-xs md:text-sm">
+                                Solicitado por <span class="font-semibold">NOMBRE_SOLICITANTE</span>
+                            </p>
+                            <p class="text-xs md:text-sm">12 3456 6789</p>
+                        </div>
+                    </div>
+
+                    <!-- Derecha: estado + total + flecha separados -->
+                    <div class="order-side px-4 py-3 flex flex-col items-end justify-center border-l">
+
+                        <!-- Botones estado -->
+                        <div class="order-status-group">
+                            <button class="order-status-btn" data-state="accept" onclick="setOrderStatus(this)">
+        Aceptar
+    </button>
+                            <button class="order-status-btn" data-state="reject" onclick="setOrderStatus(this)">
+        Rechazar
+    </button>
+                        </div>
+
+
+                        <!-- TOTAL separado -->
+                        <span class="order-total font-semibold text-sm mb-2">
+                            $ TOTAL
+                        </span>
+
+                        <!-- Flecha -->
+                        <button type="button" class="order-arrow-btn" onclick="toggleOrderDetails(this)" title="Mostrar detalles">
+                            <span data-arrow>▼</span>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Detalle (acordeón) DENTRO de .order-row -->
+                <div class="order-details hidden mt-3 mx-4 mb-3 border p-4 rounded-xl bg-gray-50 text-gray-700 text-sm">
+                    Aquí puedes agregar información sobre el pedido.
+                    <span class="italic">
+                        Entrega solo en puesto, pedido en curso, entregado, recibido por,
+                        pedido cerrado debido a, solicitante no localizado, etc.
+                    </span>
+                </div>
+            </div>
+
+            <!-- Puedes duplicar .order-row para más órdenes -->
+
+        </div>
+
+
+
+    </main>
+
+    <!-- MODAL DE AYUDA -->
+    <div id="help-modal" class="help-modal hidden">
+        <div class="help-card">
+            <h2 class="help-title">Bienvenido</h2>
+            <p class="help-text">
+                Bienvenido a la página, en este espacio podrás publicar tus productos a la venta para estas festividades, además de que podrás conocer los productos ofrecidos por nuestros compañeros estudiantes. Puedes iniciar sesión en el botón que está en la parte
+                superior derecha (ícono de usuario) para gestionar tus publicaciones y pedidos.
+            </p>
+
+            <button class="help-close" onclick="closeHelpModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- MODAL LOGIN / REGISTRO -->
+    <div id="auth-modal" class="auth-modal hidden">
+        <div class="auth-card">
+            <!-- Header del modal -->
+            <div class="auth-card-header">
+                <h2 class="auth-title">Bienvenido</h2>
+                <button class="auth-close-btn" onclick="closeAuthModal()">✕</button>
+            </div>
+
+            <!-- Tabs -->
+            <div class="auth-tabs">
+                <button id="auth-tab-login" class="auth-tab auth-tab-active" onclick="showAuthView('login')">
+                        Iniciar sesión
+                    </button>
+                <button id="auth-tab-register" class="auth-tab" onclick="showAuthView('register')">
+                        Registrarse
+                    </button>
+            </div>
+
+            <!-- Vista: Iniciar sesión -->
+            <div id="auth-view-login" class="auth-view">
+                <label class="auth-label">
+                        Token
+                        <input type="text" class="auth-input" placeholder="Ingresa tu token">
+                    </label>
+
+                <button class="auth-primary-btn" type="button">
+                        Entrar
+                    </button>
+            </div>
+
+            <!-- Vista: Registrarse -->
+            <div id="auth-view-register" class="auth-view hidden">
+
+                <label class="auth-label">
+        Nombre
+        <input type="text" class="auth-input" placeholder="Tu nombre completo">
+    </label>
+
+                <label class="auth-label">
+        Correo
+        <input type="email" class="auth-input" placeholder="tucorreo@ejemplo.com">
+    </label>
+
+                <!-- Nuevo campo agregado -->
+                <label class="auth-label">
+        Número de boleta
+        <input type="text" class="auth-input" placeholder="Tu número de boleta">
+    </label>
+
+                <button class="auth-primary-btn" type="button">
+        Registrarme
+    </button>
+
+            </div>
+
+        </div>
+    </div>
+</div>

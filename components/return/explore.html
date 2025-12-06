@@ -1,0 +1,28 @@
+<div class="flex flex-col w-full h-full">
+    <div class="flex flex-col lg:flex-row justify-between w-full p-4 bg-sidebar-0 dark:bg-sidebar-1">
+        <span class="space-y-4 lg:space-y-0 lg:self-center font-semibold tracking-tight text-xl">
+			Solidaridad KermESCOM
+		</span>
+        <div class="flex justify-evenly text-xs lg:text-base lg:self-center flex space-x-4">
+            <span class="self-center">
+				Mi token
+			</span>
+            <span id="token" class="rounded-lg p-2 font-mono bg-body-0 dark:bg-body-1">
+
+			</span>
+            <button class="rounded-lg p-2 bg-sky-500 text-white">
+				Copiar
+			</button>
+
+            <button onclick="help_token()" class="rounded-lg p-2">
+				<script src="svg/question_mark_circle.js" classData="size-6"></script>
+			</button>
+            <button onclick="load_puestos()">Puestos</button>
+
+        </div>
+    </div>
+
+    <div id="avail-items" class="p-8 grid grid-cols-2 lg:grid-cols-4 gap-8 bg-body-0 dark:bg-body-1">
+
+    </div>
+</div>

@@ -1,0 +1,38 @@
+#     PyWST config file
+# Generated with config.py
+# More information at https://github.com/cdelaof26/PyWST/blob/main/config/sample
+
+[RComponents]
+PATH = /path/to/solidaridad_kermescom_frontend/components/return
+
+FILE = explore.html
+PARAMS =
+
+FILE = message.html
+PARAMS = title, text
+
+FILE = item.html
+PARAMS = id, available, description, name, price, product_id
+
+BEHAVIOR = return
+WATCH = True
+# MINIFY_CODE = False
+
+[Components]
+PATH = /path/to/solidaridad_kermescom_frontend/components/
+FILE = main.html
+REPL_ID =
+BEHAVIOR = replace
+ONLOAD = True
+WATCH = True
+# MINIFY_CODE = False
+
+[SVG]
+PATH = /path/to/solidaridad_kermescom_frontend/svg/
+FILE = *
+REPL_ID =
+PARAMS = classData
+BEHAVIOR = replace
+ONLOAD = True
+WATCH = True
+# MINIFY_CODE = False

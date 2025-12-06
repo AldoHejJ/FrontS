@@ -1,0 +1,3874 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+*,
+ ::before,
+ ::after {
+    --tw-border-spacing-x: 0;
+    --tw-border-spacing-y: 0;
+    --tw-translate-x: 0;
+    --tw-translate-y: 0;
+    --tw-rotate: 0;
+    --tw-skew-x: 0;
+    --tw-skew-y: 0;
+    --tw-scale-x: 1;
+    --tw-scale-y: 1;
+    --tw-pan-x: ;
+    --tw-pan-y: ;
+    --tw-pinch-zoom: ;
+    --tw-scroll-snap-strictness: proximity;
+    --tw-gradient-from-position: ;
+    --tw-gradient-via-position: ;
+    --tw-gradient-to-position: ;
+    --tw-ordinal: ;
+    --tw-slashed-zero: ;
+    --tw-numeric-figure: ;
+    --tw-numeric-spacing: ;
+    --tw-numeric-fraction: ;
+    --tw-ring-inset: ;
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: rgb(59 130 246 / 0.5);
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-ring-shadow: 0 0 #0000;
+    --tw-shadow: 0 0 #0000;
+    --tw-shadow-colored: 0 0 #0000;
+    --tw-blur: ;
+    --tw-brightness: ;
+    --tw-contrast: ;
+    --tw-grayscale: ;
+    --tw-hue-rotate: ;
+    --tw-invert: ;
+    --tw-saturate: ;
+    --tw-sepia: ;
+    --tw-drop-shadow: ;
+    --tw-backdrop-blur: ;
+    --tw-backdrop-brightness: ;
+    --tw-backdrop-contrast: ;
+    --tw-backdrop-grayscale: ;
+    --tw-backdrop-hue-rotate: ;
+    --tw-backdrop-invert: ;
+    --tw-backdrop-opacity: ;
+    --tw-backdrop-saturate: ;
+    --tw-backdrop-sepia: ;
+    --tw-contain-size: ;
+    --tw-contain-layout: ;
+    --tw-contain-paint: ;
+    --tw-contain-style: ;
+}
+
+::backdrop {
+    --tw-border-spacing-x: 0;
+    --tw-border-spacing-y: 0;
+    --tw-translate-x: 0;
+    --tw-translate-y: 0;
+    --tw-rotate: 0;
+    --tw-skew-x: 0;
+    --tw-skew-y: 0;
+    --tw-scale-x: 1;
+    --tw-scale-y: 1;
+    --tw-pan-x: ;
+    --tw-pan-y: ;
+    --tw-pinch-zoom: ;
+    --tw-scroll-snap-strictness: proximity;
+    --tw-gradient-from-position: ;
+    --tw-gradient-via-position: ;
+    --tw-gradient-to-position: ;
+    --tw-ordinal: ;
+    --tw-slashed-zero: ;
+    --tw-numeric-figure: ;
+    --tw-numeric-spacing: ;
+    --tw-numeric-fraction: ;
+    --tw-ring-inset: ;
+    --tw-ring-offset-width: 0px;
+    --tw-ring-offset-color: #fff;
+    --tw-ring-color: rgb(59 130 246 / 0.5);
+    --tw-ring-offset-shadow: 0 0 #0000;
+    --tw-ring-shadow: 0 0 #0000;
+    --tw-shadow: 0 0 #0000;
+    --tw-shadow-colored: 0 0 #0000;
+    --tw-blur: ;
+    --tw-brightness: ;
+    --tw-contrast: ;
+    --tw-grayscale: ;
+    --tw-hue-rotate: ;
+    --tw-invert: ;
+    --tw-saturate: ;
+    --tw-sepia: ;
+    --tw-drop-shadow: ;
+    --tw-backdrop-blur: ;
+    --tw-backdrop-brightness: ;
+    --tw-backdrop-contrast: ;
+    --tw-backdrop-grayscale: ;
+    --tw-backdrop-hue-rotate: ;
+    --tw-backdrop-invert: ;
+    --tw-backdrop-opacity: ;
+    --tw-backdrop-saturate: ;
+    --tw-backdrop-sepia: ;
+    --tw-contain-size: ;
+    --tw-contain-layout: ;
+    --tw-contain-paint: ;
+    --tw-contain-style: ;
+}
+
+
+/*
+! tailwindcss v3.4.18 | MIT License | https://tailwindcss.com
+*/
+
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    /* 1 */
+    border-width: 0;
+    /* 2 */
+    border-style: solid;
+    /* 2 */
+    border-color: #e5e7eb;
+    /* 2 */
+}
+
+::before,
+::after {
+    --tw-content: '';
+}
+
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+body {
+    font-family: "Quicksand", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+    margin: 0;
+    /* 1 */
+    line-height: inherit;
+    /* 2 */
+}
+
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+    height: 0;
+    /* 1 */
+    color: inherit;
+    /* 2 */
+    border-top-width: 1px;
+    /* 3 */
+}
+
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+}
+
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
+
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+    font-weight: bolder;
+}
+
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    /* 1 */
+    font-feature-settings: normal;
+    /* 2 */
+    font-variation-settings: normal;
+    /* 3 */
+    font-size: 1em;
+    /* 4 */
+}
+
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+    font-size: 80%;
+}
+
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+sup {
+    top: -0.5em;
+}
+
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+    text-indent: 0;
+    /* 1 */
+    border-color: inherit;
+    /* 2 */
+    border-collapse: collapse;
+    /* 3 */
+}
+
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font-family: inherit;
+    /* 1 */
+    font-feature-settings: inherit;
+    /* 1 */
+    font-variation-settings: inherit;
+    /* 1 */
+    font-size: 100%;
+    /* 1 */
+    font-weight: inherit;
+    /* 1 */
+    line-height: inherit;
+    /* 1 */
+    letter-spacing: inherit;
+    /* 1 */
+    color: inherit;
+    /* 1 */
+    margin: 0;
+    /* 2 */
+    padding: 0;
+    /* 3 */
+}
+
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+    text-transform: none;
+}
+
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+    -webkit-appearance: button;
+    /* 1 */
+    background-color: transparent;
+    /* 2 */
+    background-image: none;
+    /* 2 */
+}
+
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+    outline: auto;
+}
+
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+    box-shadow: none;
+}
+
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+    vertical-align: baseline;
+}
+
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+    height: auto;
+}
+
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+    -webkit-appearance: textfield;
+    /* 1 */
+    outline-offset: -2px;
+    /* 2 */
+}
+
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+    -webkit-appearance: none;
+}
+
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    /* 1 */
+    font: inherit;
+    /* 2 */
+}
+
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+    display: list-item;
+}
+
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+    margin: 0;
+}
+
+fieldset {
+    margin: 0;
+    padding: 0;
+}
+
+legend {
+    padding: 0;
+}
+
+ol,
+ul,
+menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+    padding: 0;
+}
+
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+    resize: vertical;
+}
+
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+    opacity: 1;
+    /* 1 */
+    color: #9ca3af;
+    /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+    opacity: 1;
+    /* 1 */
+    color: #9ca3af;
+    /* 2 */
+}
+
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+    cursor: pointer;
+}
+
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+    cursor: default;
+}
+
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+    display: block;
+    /* 1 */
+    vertical-align: middle;
+    /* 2 */
+}
+
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+    display: none;
+}
+
+.visible {
+    visibility: visible;
+}
+
+.collapse {
+    visibility: collapse;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.relative {
+    position: relative;
+}
+
+.left-0 {
+    left: 0px;
+}
+
+.top-0 {
+    top: 0px;
+}
+
+.z-10 {
+    z-index: 10;
+}
+
+.col-span-1 {
+    grid-column: span 1 / span 1;
+}
+
+.mb-10 {
+    margin-bottom: 2.5rem;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem;
+}
+
+.mb-3 {
+    margin-bottom: 0.75rem;
+}
+
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+
+.mb-8 {
+    margin-bottom: 2rem;
+}
+
+.ml-auto {
+    margin-left: auto;
+}
+
+.mt-3 {
+    margin-top: 0.75rem;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.block {
+    display: block;
+}
+
+.flex {
+    display: flex;
+}
+
+.table {
+    display: table;
+}
+
+.grid {
+    display: grid;
+}
+
+.contents {
+    display: contents;
+}
+
+.hidden {
+    display: none;
+}
+
+.size-6 {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.size-8 {
+    width: 2rem;
+    height: 2rem;
+}
+
+.h-1\/2 {
+    height: 50%;
+}
+
+.h-28 {
+    height: 7rem;
+}
+
+.h-32 {
+    height: 8rem;
+}
+
+.h-52 {
+    height: 13rem;
+}
+
+.h-64 {
+    height: 16rem;
+}
+
+.h-dvh {
+    height: 100dvh;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.h-1 {
+    height: 0.25rem;
+}
+
+.min-h-screen {
+    min-height: 100vh;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.w-1 {
+    width: 0.25rem;
+}
+
+.flex-none {
+    flex: none;
+}
+
+.flex-grow {
+    flex-grow: 1;
+}
+
+.border-collapse {
+    border-collapse: collapse;
+}
+
+.transform {
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.resize {
+    resize: both;
+}
+
+.grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-evenly {
+    justify-content: space-evenly;
+}
+
+.gap-4 {
+    gap: 1rem;
+}
+
+.gap-5 {
+    gap: 1.25rem;
+}
+
+.gap-6 {
+    gap: 1.5rem;
+}
+
+.gap-8 {
+    gap: 2rem;
+}
+
+.space-x-4> :not([hidden])~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(1rem * var(--tw-space-x-reverse));
+    margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+}
+
+.space-y-2> :not([hidden])~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+
+.space-y-4> :not([hidden])~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+
+.space-y-8> :not([hidden])~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(2rem * var(--tw-space-y-reverse));
+}
+
+.space-y-0> :not([hidden])~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(0px * var(--tw-space-y-reverse));
+}
+
+.self-center {
+    align-self: center;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.rounded-2xl {
+    border-radius: 1rem;
+}
+
+.rounded-lg {
+    border-radius: 0.5rem;
+}
+
+.rounded-xl {
+    border-radius: 0.75rem;
+}
+
+.border {
+    border-width: 1px;
+}
+
+.border-b {
+    border-bottom-width: 1px;
+}
+
+.border-b-4 {
+    border-bottom-width: 4px;
+}
+
+.border-red-500 {
+    --tw-border-opacity: 1;
+    border-color: rgb(239 68 68 / var(--tw-border-opacity, 1));
+}
+
+.bg-black\/60 {
+    background-color: rgb(0 0 0 / 0.6);
+}
+
+.bg-gray-100 {
+    --tw-bg-opacity: 1;
+    background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1));
+}
+
+.bg-gray-200 {
+    --tw-bg-opacity: 1;
+    background-color: rgb(229 231 235 / var(--tw-bg-opacity, 1));
+}
+
+.bg-red-500 {
+    --tw-bg-opacity: 1;
+    background-color: rgb(239 68 68 / var(--tw-bg-opacity, 1));
+}
+
+.bg-sky-500 {
+    --tw-bg-opacity: 1;
+    background-color: rgb(14 165 233 / var(--tw-bg-opacity, 1));
+}
+
+.bg-white {
+    --tw-bg-opacity: 1;
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-black {
+    --tw-bg-opacity: 1;
+    background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.p-2 {
+    padding: 0.5rem;
+}
+
+.p-3 {
+    padding: 0.75rem;
+}
+
+.p-4 {
+    padding: 1rem;
+}
+
+.p-6 {
+    padding: 1.5rem;
+}
+
+.p-8 {
+    padding: 2rem;
+}
+
+.p-16 {
+    padding: 4rem;
+}
+
+.px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.py-2 {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.py-3 {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.py-4 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.font-mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+.text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+}
+
+.text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.text-xs {
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+.text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-extrabold {
+    font-weight: 800;
+}
+
+.font-medium {
+    font-weight: 500;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.leading-snug {
+    line-height: 1.375;
+}
+
+.leading-tight {
+    line-height: 1.25;
+}
+
+.tracking-tight {
+    letter-spacing: -0.025em;
+}
+
+.tracking-wide {
+    letter-spacing: 0.025em;
+}
+
+.text-gray-500 {
+    --tw-text-opacity: 1;
+    color: rgb(107 114 128 / var(--tw-text-opacity, 1));
+}
+
+.text-gray-600 {
+    --tw-text-opacity: 1;
+    color: rgb(75 85 99 / var(--tw-text-opacity, 1));
+}
+
+.text-gray-900 {
+    --tw-text-opacity: 1;
+    color: rgb(17 24 39 / var(--tw-text-opacity, 1));
+}
+
+.text-red-600 {
+    --tw-text-opacity: 1;
+    color: rgb(220 38 38 / var(--tw-text-opacity, 1));
+}
+
+.text-white {
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.underline {
+    text-decoration-line: underline;
+}
+
+.shadow {
+    --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-md {
+    --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-sm {
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.outline {
+    outline-style: solid;
+}
+
+.blur {
+    --tw-blur: blur(8px);
+    filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.invert {
+    --tw-invert: invert(100%);
+    filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.filter {
+    filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.backdrop-blur {
+    --tw-backdrop-blur: blur(8px);
+    backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+.backdrop-filter {
+    backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+.transition {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+.transition-colors {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+.duration-200 {
+    transition-duration: 200ms;
+}
+
+.duration-300 {
+    transition-duration: 300ms;
+}
+
+.shadow-cm {
+    box-shadow: 10px 2px 100px 0px rgba(0, 0, 0, 0.5);
+}
+
+.shadow-cm-sm {
+    box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.25);
+}
+
+.shadow-cm-tn {
+    box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    filter: invert(1);
+}
+
+@theme {
+    --color-sidebar-0: #F6F6F7;
+    --color-sidebar-1: #161518;
+    --color-body-0: #FFFFFF;
+    --color-body-1: #1B1A1F;
+    --color-dim-0: #66636A;
+    --color-dim-1: #97939D;
+    --color-primary-0: #3D3A43;
+    --color-primary-1: #DEE1D8;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    background: #FAFAFA;
+}
+
+::-webkit-scrollbar-thumb {
+    border: 2px solid #FAFAFA;
+    border-radius: 20px;
+    background: #C3C3C3;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #7D7D7D;
+}
+
+@media (prefers-color-scheme: dark) {
+     ::-webkit-scrollbar {
+        background: #28272C;
+    }
+     ::-webkit-scrollbar-thumb {
+        border: 2px solid #28272C;
+        background-color: #69686C;
+    }
+     ::-webkit-scrollbar-thumb:hover {
+        background-color: #949396;
+    }
+}
+
+.hover\:-translate-y-1:hover {
+    --tw-translate-y: -0.25rem;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.hover\:bg-gray-100:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-gray-200:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(229 231 235 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-red-600:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(220 38 38 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-sky-500:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(14 165 233 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-sky-600:hover {
+    --tw-bg-opacity: 1;
+    background-color: rgb(2 132 199 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:text-black:hover {
+    --tw-text-opacity: 1;
+    color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.hover\:text-white:hover {
+    --tw-text-opacity: 1;
+    color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.hover\:shadow-lg:hover {
+    --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.hover\:shadow-xl:hover {
+    --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+@media (min-width: 640px) {
+    .sm\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .md\:h-full {
+        height: 100%;
+    }
+    .md\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .md\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .lg\:h-1\/2 {
+        height: 50%;
+    }
+    .lg\:h-full {
+        height: 100%;
+    }
+    .lg\:w-1\/2 {
+        width: 50%;
+    }
+    .lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .lg\:flex-row {
+        flex-direction: row;
+    }
+    .lg\:space-x-4> :not([hidden])~ :not([hidden]) {
+        --tw-space-x-reverse: 0;
+        margin-right: calc(1rem * var(--tw-space-x-reverse));
+        margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+    }
+    .lg\:space-y-0> :not([hidden])~ :not([hidden]) {
+        --tw-space-y-reverse: 0;
+        margin-top: calc(0px * calc(1 - var(--tw-space-y-reverse)));
+        margin-bottom: calc(0px * var(--tw-space-y-reverse));
+    }
+    .lg\:self-center {
+        align-self: center;
+    }
+    .lg\:p-16 {
+        padding: 4rem;
+    }
+    .lg\:p-8 {
+        padding: 2rem;
+    }
+    .lg\:text-base {
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+}
+
+
+/* =======================================================
+   TEMA NAVIDEÑO COMPARTIDO: PUESTOS + PUBLICAR
+   (mismo fondo, header, tabs, leds, etc.)
+   ======================================================= */
+
+
+/* Fondo crema cálido y texto */
+
+#puestos-screen.puestos-theme,
+#publicar-screen.publicar-theme,
+#mis-publicaciones-screen.mis-publicaciones-theme,
+#ordenes-screen.ordenes-theme {
+    background: linear-gradient(#f7f3d7 0%, #f3eed0 40%, #f7f3d7 100%);
+    background-attachment: fixed;
+    color: #2b241a;
+}
+
+
+/* HEADER – verde pino con logo navideño */
+
+#puestos-screen header,
+#publicar-screen header,
+#ordenes-screen header {
+    background: #505f49;
+    /* verde pino oscuro */
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+
+/* Botones de iconos del header (carrito, subir, ayuda) */
+
+#puestos-screen .header-icon-btn,
+#publicar-screen .header-icon-btn {
+    color: #fdfdfd;
+    /* iconos blancos */
+    font-size: 1.25rem;
+    padding: 0.35rem 0.55rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.18);
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.35);
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+#puestos-screen .header-icon-btn:hover,
+#publicar-screen .header-icon-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateY(-1px) scale(1.05);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
+}
+
+
+/* BARRA DE TABS – rojo vino con leds multicolor en el activo */
+
+#puestos-screen nav,
+#publicar-screen nav,
+#mis-publicaciones-screen nav {
+    background: #7b1a14;
+    /* rojo vino */
+    border-top: 3px solid #505f49;
+    /* línea verde arriba */
+}
+
+#puestos-screen nav button,
+#publicar-screen nav button,
+#mis-publicaciones-screen nav button {
+    background: #7b1a14;
+    color: #fdf6e3;
+    padding-inline: 1.25rem;
+    padding-block: 0.6rem;
+    position: relative;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#puestos-screen nav button:hover,
+#publicar-screen nav button:hover,
+#mis-publicaciones-screen nav button:hover {
+    transform: translateY(-1px);
+}
+
+#puestos-screen nav button.tab-active,
+#publicar-screen nav button.tab-active,
+#mis-publicaciones-screen nav button.tab-active {
+    font-weight: 700;
+}
+
+
+/* Tira de foquitos navideños multicolor en el tab activo */
+
+#puestos-screen nav button.tab-active::after,
+#publicar-screen nav button.tab-active::after,
+#mis-publicaciones-screen nav button.tab-active::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    bottom: -4px;
+    height: 6px;
+    background-image: radial-gradient(circle, #facc15 45%, transparent 50%), /* dorado */
+    radial-gradient(circle, #22c55e 45%, transparent 50%), /* verde */
+    radial-gradient(circle, #ef4444 45%, transparent 50%), /* rojo */
+    radial-gradient(circle, #3b82f6 45%, transparent 50%);
+    /* azul piñata */
+    background-size: 22px 6px;
+    background-repeat: repeat-x;
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
+    animation: leds-move 1.1s linear infinite;
+}
+
+
+/* =======================================================
+   CARDS COMPARTIDAS (DESTACADA + PRODUCTOS / PUBLICAR)
+   ======================================================= */
+
+
+/* Imagen destacada dentro de la featured-card */
+
+
+/* Caja completa de la featured-card */
+
+#puestos-screen .featured-card,
+#publicar-screen .featured-card {
+    position: relative;
+    border-radius: 1.5rem;
+    border: 2px solid #c28b1a;
+    background: #f7f3d7;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Marco interno para toda la featured-card */
+
+#puestos-screen .featured-card::before,
+#publicar-screen .featured-card::before {
+    content: "";
+    position: absolute;
+    inset: 0.75rem;
+    border-radius: 1.2rem;
+    border: 3px solid #7b1a14;
+    /* rojo vino */
+    box-shadow: 0 0 0 2px #fdf6e3;
+    /* línea crema alrededor */
+    pointer-events: none;
+}
+
+
+/* Tarjetas de producto (puestos) – disponible para reutilizar si algún día las usas en Publicar */
+
+#puestos-screen .product-card,
+#publicar-screen .product-card {
+    border-radius: 1.25rem;
+    border: 2px solid #505f49;
+    background: #505f49;
+    color: #fdf6e3;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#puestos-screen .product-card:hover,
+#publicar-screen .product-card:hover {
+    transform: translateY(-5px);
+    border-color: #c28b1a;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+#puestos-screen .product-card>div:first-child,
+#publicar-screen .product-card>div:first-child {
+    background: #7b1a14;
+    color: #f7f3d7;
+}
+
+#puestos-screen .product-card h3,
+#publicar-screen .product-card h3 {
+    color: #fdf6e3;
+}
+
+#puestos-screen .product-card p,
+#publicar-screen .product-card p {
+    color: #fbead0;
+}
+
+
+/* Animación de entrada en ambas pantallas */
+
+#puestos-screen .featured-card,
+#publicar-screen .featured-card,
+#puestos-screen .product-card,
+#publicar-screen .product-card {
+    animation: fade-up 0.5s ease-out;
+}
+
+
+/* ===========================
+   CARD DESTACADA – MOSTAZA
+   =========================== */
+
+
+/* Caja de imagen del producto destacado */
+
+
+/* Asegúrate de que la card pueda tener pseudo-elementos posicionados */
+
+
+/* ===========================
+   TARJETAS DE PRODUCTO
+   =========================== */
+
+#puestos-screen .product-card {
+    border-radius: 1.25rem;
+    border: 2px solid #505f49;
+    background: #505f49;
+    /* verde pino de las tarjetas */
+    color: #fdf6e3;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#puestos-screen .product-card:hover {
+    transform: translateY(-5px);
+    border-color: #c28b1a;
+    /* resalta en mostaza */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+
+/* “Imagen” dentro de la tarjeta */
+
+#puestos-screen .product-card>div:first-child {
+    background: #7b1a14;
+    /* rojo vino */
+    color: #f7f3d7;
+}
+
+
+/* Texto de nombre y precio */
+
+#puestos-screen .product-card h3 {
+    color: #fdf6e3;
+}
+
+#puestos-screen .product-card p {
+    color: #fbead0;
+}
+
+
+/* ===========================
+   ANIMACIÓN DE ENTRADA
+   =========================== */
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#puestos-screen .featured-card,
+#puestos-screen .product-card {
+    animation: fade-up 0.5s ease-out;
+}
+
+
+/* ===========================
+   EFECTO DE NIEVE CONTINUA + ACUMULACIÓN
+   =========================== */
+
+.snow {
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    overflow: hidden;
+}
+
+
+/* Copos base */
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    color: rgba(255, 255, 255, 0.96);
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    /* 🔁 nunca se detiene */
+    user-select: none;
+}
+
+
+/* Tamaños */
+
+.snowflake.small {
+    font-size: 1rem;
+    opacity: 0.7;
+}
+
+.snowflake.medium {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.snowflake.large {
+    font-size: 1.4rem;
+    opacity: 1;
+}
+
+
+/* Animación de caída con balanceo */
+
+@keyframes fall {
+    0% {
+        transform: translateX(0) translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+    50% {
+        transform: translateX(20px) translateY(50vh) rotate(180deg);
+        opacity: 0.95;
+    }
+    100% {
+        transform: translateX(-20px) translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* Zona de acumulación en la parte baja */
+
+.snow-ground {
+    pointer-events: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 80px;
+    z-index: 4;
+    background: linear-gradient( to top, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.7), transparent);
+    overflow: hidden;
+}
+
+
+/* “Montoncitos” de nieve acumulada */
+
+.snow-chunk {
+    position: absolute;
+    bottom: 0;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
+}
+
+
+/* Título navideño con Great Vibes + glitter */
+
+.titulo-navidad {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.4rem;
+    letter-spacing: 0.04em;
+    position: relative;
+    /* Degradado dorado/blanco que se mueve */
+    background-image: linear-gradient( 120deg, #ffffff, #0c0c0c, #0a0a0a, #0e0d0d);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: glitter-move 3s linear infinite;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+
+/* Destellitos encima del texto */
+
+.titulo-navidad::after {
+    content: "✦";
+    position: absolute;
+    top: -0.4rem;
+    right: -0.4rem;
+    font-size: 1rem;
+    color: #ffffff;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.9), 0 0 10px rgba(250, 204, 21, 0.9);
+    animation: glitter-spark 1.8s ease-in-out infinite;
+}
+
+
+/* Movimiento del brillo */
+
+@keyframes glitter-move {
+    0% {
+        background-position: 0% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+
+/* Pequeño parpadeo del destello */
+
+@keyframes glitter-spark {
+    0%,
+    100% {
+        transform: scale(0.6) rotate(0deg);
+        opacity: 0;
+    }
+    40% {
+        transform: scale(1.1) rotate(15deg);
+        opacity: 1;
+    }
+    60% {
+        transform: scale(0.9) rotate(-10deg);
+        opacity: 0.7;
+    }
+}
+
+#puestos-screen main {
+    padding-top: 3rem !important;
+    /* antes 2rem, ahora más espacio */
+}
+
+
+/* Aumentar espacio entre tarjeta destacada y tarjetas inferiores */
+
+#puestos-screen .featured-card {
+    margin-bottom: 3rem !important;
+}
+
+
+/* (Opcional) extra separation for safety */
+
+#puestos-screen main>section:first-of-type {
+    margin-bottom: 3rem !important;
+}
+
+
+/* ===========================
+   PUBLICAR – RECUADRO PRINCIPAL AMPLIADO
+   ============================ */
+
+#publicar-screen .publicar-card {
+    width: 95%;
+    /* Mucho más ancho */
+    margin: 0 auto;
+    /* Centrado */
+    padding: 2rem 2.5rem;
+    /* Más espacio interno */
+    background: #f8f4d8;
+    /* Crema suave */
+    border-radius: 1.5rem;
+    /* Marco estilo “Puestos” */
+    border: 3px solid #7b1a14;
+    /* Rojo vino */
+    box-shadow: 0 0 0 3px #fdf6e3, /* Línea crema */
+    0 20px 40px rgba(0, 0, 0, 0.25);
+    /* Sombra elegante */
+}
+
+
+/* Separación superior bajo navbar */
+
+#publicar-screen main {
+    padding-top: 4rem !important;
+}
+
+
+/* GRID más equilibrado */
+
+#publicar-screen .publicar-card .grid {
+    grid-template-columns: 1.3fr 1fr !important;
+    column-gap: 2.2rem;
+    align-items: start;
+}
+
+
+/* Imagen más grande */
+
+#publicar-screen #product-image-viewer {
+    height: 420px !important;
+}
+
+
+/* Área derecha más espaciosa */
+
+#publicar-screen .publicar-card .p-6,
+#publicar-screen .publicar-card .p-8 {
+    padding: 2rem !important;
+}
+
+
+/* Inputs más visibles */
+
+#publicar-screen input,
+#publicar-screen textarea {
+    background: #fffef6;
+    border: 2px solid #7b1a14 !important;
+    /* Rojo vino */
+    border-radius: 0.4rem;
+    padding: 0.45rem 0.6rem;
+    color: #2b241a;
+}
+
+#publicar-screen input:focus,
+#publicar-screen textarea:focus {
+    outline: none;
+    border-color: #c28b1a !important;
+    /* Mostaza */
+    box-shadow: 0 0 6px rgba(194, 139, 26, 0.4);
+}
+
+
+/* Botón Publicar coherente con el estilo navideño */
+
+#publicar-screen button[type="button"],
+#publicar-screen button[type="submit"] {
+    background: #7b1a14;
+    color: #fdf6e3;
+    border: 2px solid #c28b1a;
+    padding: 0.5rem 1.4rem;
+    border-radius: 0.4rem;
+    transition: 0.2s;
+}
+
+#publicar-screen button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+#puestos-screen button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+#mis-publicaciones-screen button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+#mis-pedidos-screen button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+#ordenes-screen button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+
+/* Aumentar altura del contenedor en PUBLICAR */
+
+#publicar-screen main>div>section {
+    min-height: 72.5vh;
+    /* puedes subirlo a 75vh o 80vh si quieres aún más */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Flecha izquierda (colocada totalmente al lado IZQUIERDO del recuadro) */
+
+#publicar-screen #prev-image-btn {
+    left: -25px !important;
+    /* saca la flecha hacia afuera */
+    top: 45% !important;
+    /* ajusta vertical si deseas */
+    z-index: 10;
+    background: #7b1a14;
+    color: #fdf6e3;
+    border-color: #7b1a14;
+}
+
+
+/* Flecha derecha */
+
+#publicar-screen #next-image-btn {
+    right: -25px !important;
+    /* saca la flecha hacia afuera */
+    top: 45% !important;
+    z-index: 10;
+    background: #7b1a14;
+    color: #fdf6e3;
+    border-color: #7b1a14;
+}
+
+
+/* ============================================
+   Flechas del área de imágenes – estilo navideño
+   ============================================ */
+
+#publicar-screen .arrow-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #7b1a14;
+    /* rojo vino */
+    color: #fdf6e3;
+    /* crema */
+    border: 2px solid #fdf6e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+
+/* Hover */
+
+#publicar-screen .arrow-btn:hover {
+    transform: translateY(-3px) scale(1.1);
+    background: #a32820;
+    /* rojo más vivo */
+    box-shadow: 0 0 12px rgba(250, 204, 21, 0.8);
+    /* glow dorado */
+}
+
+
+/* Activo (click) */
+
+#publicar-screen .arrow-btn:active {
+    transform: scale(0.92);
+    box-shadow: 0 0 6px rgba(250, 204, 21, 0.5);
+}
+
+
+/* === HEADER NAVIDEÑO COMPARTIDO (Puestos y Publicar) === */
+
+.app-header {
+    background: #505f49;
+    /* verde pino */
+    color: #fdf6e3;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+
+/* Texto “Mi token” */
+
+.app-header-token p {
+    color: #fdf6e3;
+}
+
+
+/* Botones de la esquina (carrito, subir, ?) */
+
+.app-header-icon {
+    background: #7b1a14;
+    /* rojo vino */
+    border: 2px solid #fdf6e3;
+    /* borde crema */
+    color: #fdf6e3;
+    width: 42px;
+    height: 42px;
+    border-radius: 0.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.35);
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.app-header-icon:hover {
+    background: #c28b1a;
+    /* mostaza dorado */
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(250, 204, 21, 0.8);
+}
+
+.app-header-icon:active {
+    transform: scale(0.94);
+    box-shadow: 0 0 6px rgba(250, 204, 21, 0.5);
+}
+
+
+/*ESTILO PARA MIS PUBLICACIONES*/
+
+
+/* ===== MIS PUBLICACIONES – CARDS ===== */
+
+#mis-publicaciones-screen .publication-card {
+    background: #f8f4d8;
+    border-radius: 1rem;
+    border: 2px solid #7b1a14;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+    padding: 0;
+    /* nos apoyamos en las subclases */
+}
+
+#mis-publicaciones-screen .pub-image-box {
+    width: 7rem;
+    min-height: 6rem;
+    border-right: 2px solid #7b1a14;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #b47a18;
+    color: #fdf6e3;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+#mis-publicaciones-screen .pub-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.9rem 1.3rem;
+}
+
+#mis-publicaciones-screen .pub-main-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+#mis-publicaciones-screen .pub-name {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+#mis-publicaciones-screen .pub-stock {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+#mis-publicaciones-screen .pub-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.4rem;
+    min-width: 150px;
+    font-size: 0.9rem;
+}
+
+#mis-publicaciones-screen .pub-price {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+#mis-publicaciones-screen .pub-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+#mis-publicaciones-screen .pub-btn {
+    width: 2.4rem;
+    height: 2rem;
+    border-radius: 0.4rem;
+    border: 2px solid #7b1a14;
+    background: #fdf6e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+#mis-publicaciones-screen .pub-btn-edit:hover {
+    background: #c28b1a;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.8);
+    transform: translateY(-1px);
+}
+
+#mis-publicaciones-screen .pub-btn-delete {
+    border-color: #7b1a14;
+}
+
+#mis-publicaciones-screen .pub-btn-delete:hover {
+    background: #7b1a14;
+    color: #fdf6e3;
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.7);
+    transform: translateY(-1px);
+}
+
+
+/* ======  MIS PEDIDOS ====== */
+
+#mis-pedidos-screen {
+    background: linear-gradient(#f7f3d7 0%, #f3eed0 40%, #f7f3d7 100%);
+    background-attachment: fixed;
+    color: #2b241a;
+}
+
+
+/* Header ya usa .app-header, .app-header-icon, .titulo-navidad, etc. */
+
+
+/* ====== TABS MIS PEDIDOS (mismo estilo que las demás) ====== */
+
+#mis-pedidos-screen nav {
+    background: #7b1a14;
+    /* rojo vino */
+    border-top: 3px solid #505f49;
+    /* verde pino */
+}
+
+#mis-pedidos-screen nav button {
+    background: #7b1a14;
+    color: #fdf6e3;
+    position: relative;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#mis-pedidos-screen nav button:hover {
+    transform: translateY(-1px);
+}
+
+#mis-pedidos-screen nav button.tab-active {
+    font-weight: 700;
+}
+
+
+/* leds navideños en el tab activo */
+
+#mis-pedidos-screen nav button.tab-active::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    bottom: -4px;
+    height: 6px;
+    background-image: radial-gradient(circle, #facc15 45%, transparent 50%), radial-gradient(circle, #22c55e 45%, transparent 50%), radial-gradient(circle, #ef4444 45%, transparent 50%), radial-gradient(circle, #3b82f6 45%, transparent 50%);
+    background-size: 22px 6px;
+    background-repeat: repeat-x;
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
+    animation: leds-move 1.1s linear infinite;
+}
+
+
+/* ====== CARDS DE PEDIDOS – ESTILO NAVIDEÑO ====== */
+
+#mis-pedidos-screen .pedido-row {
+    border-radius: 1.25rem;
+    border: 2px solid #505f49;
+    background: #f8f4d8;
+    /* crema */
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#mis-pedidos-screen .pedido-row:hover {
+    transform: translateY(-4px);
+    border-color: #c28b1a;
+    /* mostaza */
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Imagen */
+
+#mis-pedidos-screen .pedido-img {
+    border-right: 2px solid #505f49;
+    border-bottom: 2px solid #505f49;
+    /* <-- NUEVO */
+    background: #fffdf3;
+    color: #7b1a14;
+}
+
+
+/* Detalles desplegables */
+
+#mis-pedidos-screen .pedido-details {
+    border-top: 1px solid #d1c8a3;
+    margin: 0 1rem 0.9rem;
+    border-radius: 0.75rem;
+    background: #fffdf3;
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+    color: #4b463b;
+}
+
+
+/* Estado */
+
+#mis-pedidos-screen .pedido-status-btn {
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    border: 2px solid #22c55e;
+    background: #dcfce7;
+    color: #166534;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+
+/* Total */
+
+#mis-pedidos-screen .pedido-total {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #3b0d0d;
+}
+
+
+/* Flecha de detalles */
+
+#mis-pedidos-screen .pedido-arrow-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 2px solid #fdf6e3;
+    background: #7b1a14;
+    color: #fdf6e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+#mis-pedidos-screen .pedido-arrow-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    background: #a32820;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.8);
+}
+
+
+/* Botón eliminar */
+
+#mis-pedidos-screen .pedido-delete-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 2px solid #ef4444;
+    background: #fff5f5;
+    color: #b91c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#mis-pedidos-screen .pedido-delete-btn:hover {
+    background: #fee2e2;
+    transform: translateY(-1px);
+    box-shadow: 0 0 8px rgba(248, 113, 113, 0.8);
+}
+
+
+/* ===== MIS PEDIDOS – TARJETA TIPO FILA COMO MIS PUBLICACIONES ===== */
+
+#mis-pedidos-screen {
+    background: linear-gradient(#f7f3d7 0%, #f3eed0 40%, #f7f3d7 100%);
+    color: #2b241a;
+}
+
+
+/* lista centrada, como en Mis publicaciones */
+
+#mis-pedidos-screen #pedidos-list {
+    margin-top: 1rem;
+}
+
+
+/* tarjeta completa del pedido */
+
+#mis-pedidos-screen .pedido-row {
+    width: 96%;
+    margin: 0 auto 1.25rem;
+    border-radius: 1.1rem;
+    border: 2px solid #7b1a14;
+    /* rojo vino */
+    background: #f7f3d7;
+    /* crema */
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+
+/* contenido interno: que parezca una sola fila contínua */
+
+#mis-pedidos-screen .pedido-row>.grid {
+    grid-template-columns: 200px 1fr;
+    /* columna imagen más amplia */
+    gap: 0;
+    padding: 0;
+}
+
+
+/* celda de imagen, tipo “bloque mostaza” */
+
+#mis-pedidos-screen .pedido-row>.grid>div:first-child {
+    background: #b47a18;
+    /* mostaza */
+    color: #fef9e7;
+    border-right: 2px solid #7b1a14;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+
+/* contenedor grande de info (segunda columna de la grid) */
+
+#mis-pedidos-screen .pedido-row>.grid>div:last-child {
+    padding: 0.9rem 1.4rem;
+    background: #f7f3d7;
+}
+
+
+/* bloque con nombre, cantidad, vendedor, teléfono */
+
+#mis-pedidos-screen .pedido-row .flex.flex-col.justify-center p:first-child {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+#mis-pedidos-screen .pedido-row .flex.flex-col.justify-center p:nth-child(2) {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+
+/* columna derecha (estado, total, flecha, eliminar) */
+
+#mis-pedidos-screen .pedido-row .flex.flex-col.items-end {
+    align-items: flex-end;
+}
+
+
+/* badge de estado */
+
+#mis-pedidos-screen .pedido-status-btn {
+    border-radius: 999px;
+    border: 2px solid #15803d;
+    background: rgba(22, 163, 74, 0.12);
+    color: #166534;
+    font-weight: 600;
+}
+
+
+/* ejemplo si quisieras estado cerrado vía data-state="closed" */
+
+#mis-pedidos-screen .pedido-status-btn[data-state="closed"] {
+    border-color: #b91c1c;
+    background: rgba(220, 38, 38, 0.12);
+    color: #991b1b;
+}
+
+
+/* total en negritas */
+
+#mis-pedidos-screen .pedido-row span.font-semibold {
+    font-size: 0.95rem;
+}
+
+
+/* flecha de detalles */
+
+#mis-pedidos-screen .pedido-arrow-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 2px solid #7b1a14;
+    background: #7b1a14;
+    color: #fdf6e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+#mis-pedidos-screen .pedido-arrow-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    background: #15803d;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.7);
+}
+
+
+/* botón eliminar coherente con el resto del tema */
+
+#mis-pedidos-screen .pedido-row button[onclick^="deletePedido"] {
+    border: 2px solid #7b1a14;
+    color: #7b1a14;
+    background: #fdf6e3;
+    transition: background .2s ease, transform .15s ease, box-shadow .2s ease;
+}
+
+#mis-pedidos-screen .pedido-row button[onclick^="deletePedido"]:hover {
+    background: #c62828;
+    color: #fdf6e3;
+    box-shadow: 0 0 10px rgba(198, 40, 40, 0.7);
+    transform: translateY(-2px);
+}
+
+
+/* ===========================
+   ÓRDENES – ESTILO NAVIDEÑO
+   =========================== */
+
+
+/* ====== FONDO ÓRDENES ====== */
+
+#ordenes-screen {
+    background: linear-gradient(#f7f3d7 0%, #f3eed0 40%, #f7f3d7 100%);
+    background-attachment: fixed;
+    color: #2b241a;
+}
+
+
+/* ====== TABS ÓRDENES – igual que Mis pedidos ====== */
+
+#ordenes-screen nav {
+    background: #7b1a14;
+    border-top: 3px solid #505f49;
+    /* verde pino */
+}
+
+#ordenes-screen nav button {
+    background: #7b1a14;
+    color: #fdf6e3;
+    padding-inline: 1.25rem;
+    padding-block: 0.6rem;
+    position: relative;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#ordenes-screen nav button:hover {
+    transform: translateY(-1px);
+}
+
+#ordenes-screen nav button.tab-active {
+    font-weight: 700;
+}
+
+
+/* foquitos del tab activo */
+
+#ordenes-screen nav button.tab-active::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    bottom: -4px;
+    height: 6px;
+    background-image: radial-gradient(circle, #facc15 45%, transparent 50%), radial-gradient(circle, #22c55e 45%, transparent 50%), radial-gradient(circle, #ef4444 45%, transparent 50%), radial-gradient(circle, #3b82f6 45%, transparent 50%);
+    background-size: 22px 6px;
+    background-repeat: repeat-x;
+    filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.9));
+    animation: leds-move 1.1s linear infinite;
+}
+
+
+/* ====== CARDS DE ÓRDENES – ESTILO NAVIDEÑO (similar a pedidos) ====== */
+
+#ordenes-screen .order-row {
+    border-radius: 1.25rem;
+    border: 2px solid #7b1a14;
+    background: #f8f4d8;
+    /* crema */
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#ordenes-screen .order-row:hover {
+    transform: translateY(-4px);
+    border-color: #c28b1a;
+    /* mostaza */
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Imagen de la orden */
+
+#ordenes-screen .order-row>div>.w-24 {
+    background: #f1e1b0;
+    /* mostaza suave */
+}
+
+
+/* TOTAL + flecha alineados a la derecha (ya lo están, esto solo asegura) */
+
+#ordenes-screen .order-toggle {
+    text-align: right;
+}
+
+
+/* Info central */
+
+#ordenes-screen .order-info {
+    padding-block: 0.2rem;
+}
+
+#ordenes-screen .order-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+#ordenes-screen .order-qty {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#ordenes-screen .order-text {
+    font-size: 0.8rem;
+}
+
+#ordenes-screen .order-phone {
+    color: #4b5563;
+}
+
+#ordenes-screen .order-strong {
+    font-weight: 600;
+}
+
+
+/* Columna derecha (estado + total + flecha) */
+
+#ordenes-screen .order-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+    min-width: 160px;
+}
+
+
+/* Botones de estado, como los de Mis pedidos */
+
+#ordenes-screen .order-status-group {
+    display: flex;
+    gap: 0.4rem;
+}
+
+#ordenes-screen .order-status-btn {
+    padding: 0.15rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+
+/* Botones de estado en ÓRDENES */
+
+#ordenes-screen .order-status-btn[data-state="accept"] {
+    background: #bbf7d0;
+    /* verde claro */
+    color: #166534;
+    border-color: #16a34a;
+}
+
+#ordenes-screen .order-status-btn[data-state="reject"] {
+    background: #fee2e2;
+    /* rojo claro */
+    color: #b91c1c;
+    border-color: #ef4444;
+}
+
+
+/* Botón marcado como “seleccionado” (cuando ya está aceptado) */
+
+#ordenes-screen .order-status-btn.order-status-selected {
+    box-shadow: 0 0 10px rgba(34, 197, 94, 0.7);
+}
+
+
+/* Total + flecha */
+
+#ordenes-screen .order-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-left: 1px solid #d1d5db;
+    padding-left: 0.75rem;
+    background: transparent;
+    cursor: pointer;
+}
+
+#ordenes-screen .order-total {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#ordenes-screen .order-arrow {
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+
+/* Cuando el detalle está abierto, puedes rotar la flecha en JS */
+
+#ordenes-screen .order-row.open .order-arrow {
+    transform: rotate(180deg);
+}
+
+
+/* Detalle */
+
+#ordenes-screen .order-details {
+    margin: 0 1rem 0.85rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid #e5e7eb;
+    background: #f3f4f6;
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+    color: #374151;
+}
+
+
+/* Opciones de cierre */
+
+#ordenes-screen .close-option {
+    border-radius: 0.6rem;
+    border: 1px solid #7b1a14;
+}
+
+#ordenes-screen .close-option:hover {
+    background: #fef9e7;
+}
+
+
+/* Botones del modal */
+
+#ordenes-screen #close-order-modal button {
+    border-radius: 0.5rem;
+}
+
+
+/* Botones igual estilo que pedidos */
+
+#mis-publicaciones-screen .pub-actions button {
+    background: #7b1a14;
+    border: 2px solid #f8f4d8;
+    color: #f8f4d8;
+    border-radius: 0.4rem;
+    padding: 0.2rem 0.7rem;
+    transition: 0.2s;
+}
+
+#mis-publicaciones-screen .pub-actions button:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+}
+
+
+/* Mismo fondo navideño que los otros screens */
+
+
+/* Quitar la línea blanca entre el header verde y la barra roja SOLO en Órdenes */
+
+#ordenes-screen .app-header>.border-b {
+    border-bottom: 0;
+    /* anula el border-b de Tailwind */
+}
+
+
+/* Asegurar que la barra de tabs de Órdenes sea igual a las demás */
+
+#ordenes-screen nav {
+    background: #7b1a14;
+    /* rojo vino */
+    border-top: 3px solid #505f49;
+    /* verde pino */
+}
+
+
+/* Estilo de los botones de tabs en Órdenes */
+
+#ordenes-screen nav button {
+    background: #7b1a14;
+    color: #fdf6e3;
+    position: relative;
+    padding-inline: 1.25rem;
+    padding-block: 0.6rem;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+#ordenes-screen nav button:hover {
+    transform: translateY(-1px);
+}
+
+#ordenes-screen nav button.tab-active {
+    font-weight: 700;
+}
+
+
+/* Quitar la línea entre header verde y barra roja de tabs */
+
+
+/* Quitamos el borde inferior del header */
+
+.app-header {
+    border-bottom: 0 !important;
+}
+
+
+/* Quitamos el borde superior de la barra de tabs */
+
+#puestos-screen nav,
+#publicar-screen nav,
+#mis-publicaciones-screen nav,
+#mis-pedidos-screen nav,
+#ordenes-screen nav {
+    margin-top: 0;
+    border-top: 0 !important;
+}
+
+
+/* Modal global encima de TODO */
+
+#help-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999 !important;
+}
+
+
+/* Evitar scroll cuando el modal está abierto */
+
+body.modal-open {
+    overflow: hidden;
+}
+
+
+/* === MODAL OVERLAY === */
+
+.help-modal {
+    position: fixed;
+    inset: 0;
+    /* top:0; right:0; bottom:0; left:0 */
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    /* por encima de header, nieve, etc. */
+    backdrop-filter: blur(2px);
+}
+
+
+/* === TARJETA DEL MODAL (estilo igual a tarjetas de pedidos) === */
+
+.help-card {
+    width: 420px;
+    /* Más pequeña */
+    max-width: 90%;
+    background: #f8f4d8;
+    /* Crema */
+    border: 2px solid #505f49;
+    /* Verde pino como tarjetas */
+    border-radius: 1.25rem;
+    /* Misma curvatura */
+    padding: 2rem;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    animation: fadeIn 0.25s ease-out;
+}
+
+
+/* === TEXTO === */
+
+.help-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #7b1a14;
+    /* Rojo vino */
+    margin-bottom: 0.5rem;
+}
+
+.help-text {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.35rem;
+    margin-bottom: 1.5rem;
+}
+
+
+/* === BOTÓN CERRAR === */
+
+.help-close {
+    background: #7b1a14;
+    color: #fdf6e3;
+    padding: 0.5rem 1.2rem;
+    border-radius: 0.6rem;
+    border: 2px solid #505f49;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.help-close:hover {
+    background: #92231c;
+    transform: translateY(-2px);
+}
+
+
+/* Animación suave */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* Oculto por defecto */
+
+.hidden {
+    display: none;
+}
+
+#ordenes-screen main {
+    margin-top: 0;
+    padding-top: 1rem;
+    /* uniforme con otras pestañas */
+}
+
+
+/* Botón general estilo navideño */
+
+.add-btn {
+    margin-top: 1.5rem;
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.7rem 1.6rem;
+    font-size: 1rem;
+    font-weight: 700;
+    background: #f8f4d8;
+    /* crema */
+    color: #7b1a14;
+    /* rojo vino */
+    border: 2px solid #505f49;
+    /* verde pino */
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.add-btn:hover {
+    transform: translateY(-4px);
+    border-color: #c28b1a;
+    /* mostaza */
+    box-shadow: 0 14px 26px rgba(0, 0, 0, 0.30);
+    cursor: pointer;
+}
+
+
+/* Bloque derecho: lo empuja completamente hacia la orilla */
+
+#ordenes-screen .order-side {
+    margin-left: auto;
+    /* se va hasta la derecha */
+    min-width: 230px;
+}
+
+
+/* Estilo del total */
+
+#ordenes-screen .order-total {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+
+/* Botón redondo de la flecha (ya NO va pegado al total) */
+
+#ordenes-screen .order-arrow-btn {
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 9999px;
+    border: 2px solid #505f49;
+    background: #fffdf3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+#ordenes-screen .order-arrow-btn:hover {
+    background: #c28b1a;
+    color: #fdf6e3;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+    transform: translateY(-1px);
+}
+
+
+/* Responsivo: centrado también en móvil */
+
+@media (max-width: 640px) {
+    .add-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* === SOLO EL TEXTO QUE SE DESPLIEGA AL ABRIR ▼ === */
+
+#mis-pedidos-screen .pedido-details {
+    background: #fffdf3;
+    /* crema claro como las tarjetas */
+    border: 2px solid #505f49;
+    /* marco verde pino igual que las tarjetas */
+    border-radius: 0.9rem;
+    /* bordes redondeados */
+    margin: 0.6rem 1rem 0.9rem;
+    /* mejor distribución visual */
+    padding: 0.9rem 1.2rem;
+    /* espacio interno */
+    font-size: 0.85rem;
+    /* buen tamaño de texto */
+    color: #4b463b;
+    /* texto navideño suave */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    /* sombra ligera */
+}
+
+
+/* ===== MODAL LOGIN / REGISTRO ===== */
+
+.auth-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    /* súbelo de 60 a 9999 */
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Para ocultarlo con la clase hidden de Tailwind */
+
+.auth-modal.hidden {
+    display: none;
+}
+
+.auth-card {
+    width: min(90vw, 480px);
+    background: #f8f4d8;
+    /* crema como las tarjetas */
+    border-radius: 1.25rem;
+    border: 3px solid #7b1a14;
+    /* rojo vino del tema */
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    padding: 1.5rem 1.75rem;
+}
+
+
+/* Header del modal */
+
+.auth-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.auth-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #3b2b19;
+}
+
+.auth-close-btn {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    border: 2px solid #7b1a14;
+    background: #fdf6e3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.auth-close-btn:hover {
+    background: #c28b1a;
+    color: #fdf6e3;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.8);
+    transform: translateY(-1px);
+}
+
+
+/* Tabs */
+
+.auth-tabs {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid #7b1a14;
+    background: #fdf6e3;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #3b2b19;
+    transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-tab-active {
+    background: #7b1a14;
+    color: #fdf6e3;
+    box-shadow: 0 0 10px rgba(250, 204, 21, 0.7);
+}
+
+
+/* Vistas */
+
+.auth-view {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.auth-view.hidden {
+    display: none;
+}
+
+.auth-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #3b2b19;
+}
+
+.auth-input {
+    border-radius: 0.5rem;
+    border: 2px solid #7b1a14;
+    background: #fffdf3;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.9rem;
+    color: #2b241a;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #c28b1a;
+    box-shadow: 0 0 6px rgba(194, 139, 26, 0.4);
+}
+
+
+/* Botón principal */
+
+.auth-primary-btn {
+    margin-top: 0.5rem;
+    padding: 0.45rem 0.8rem;
+    border-radius: 0.6rem;
+    border: 2px solid #c28b1a;
+    background: #7b1a14;
+    color: #fdf6e3;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.auth-primary-btn:hover {
+    background: #c28b1a;
+    color: #3b0d0d;
+    box-shadow: 0 0 12px rgba(250, 204, 21, 0.85);
+    transform: translateY(-1px);
+}
+
+
+/* Botón "Ver más productos" debajo de la lista */
+
+#mis-pedidos-screen .add-pedido-btn {
+    background: #f8f4d8;
+    /* crema */
+    border: 2px solid #505f49;
+    /* verde pino (como las tarjetas) */
+    color: #7b1a14;
+    /* rojo vino */
+    border-radius: 1rem;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#mis-pedidos-screen .add-pedido-btn:hover {
+    transform: translateY(-3px);
+    border-color: #c28b1a;
+    /* mostaza, igual que hover tarjetas */
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+    background: #fff8e6;
+    /* crema más clara */
+}
+
+
+/* Contenedor del botón: siempre centrado */
+
+#mis-pedidos-screen .add-pedido-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+}
+
+
+/* Botón general */
+
+#mis-pedidos-screen .add-pedido-btn {
+    padding: 0.85rem 1.5rem;
+    font-weight: 700;
+    border-radius: 1rem;
+    background: #f8f4d8;
+    /* crema */
+    border: 2px solid #505f49;
+    /* verde pino */
+    color: #7b1a14;
+    /* rojo vino */
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+/* Hover */
+
+#mis-pedidos-screen .add-pedido-btn:hover {
+    transform: translateY(-3px);
+    border-color: #c28b1a;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.28);
+    background: #fff8e6;
+}
+
+
+/* 📱 Versión móvil: botón más ancho y centrado */
+
+@media (max-width: 640px) {
+    #mis-pedidos-screen .add-pedido-btn {
+        width: 90%;
+        /* OCU
+PA casi toda la pantalla */
+        text-align: center;
+        font-size: 1rem;
+        padding: 1rem;
+    }
+}
+
+
+/* === ORDER DETAILS — Marco verde como MIS PEDIDOS === */
+
+#ordenes-screen .order-details {
+    background: #fffdf3;
+    /* crema claro */
+    border: 2px solid #505f49;
+    /* ✔ borde verde igual que MIS PEDIDOS */
+    border-radius: 0.9rem;
+    margin: 0.6rem 1.2rem 1rem;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+    font-size: 0.9rem;
+    color: #4b463b;
+}
+
+.order-details.hidden {
+    display: none;
+}
+
+
+/* Indicador de estado – Mis pedidos */
+
+#mis-pedidos-screen .pedido-status-indicator {
+    padding: 0.25rem 1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: 2px solid;
+    display: inline-block;
+}
+
+
+/* Estado Aceptado */
+
+#mis-pedidos-screen .pedido-status-indicator[data-state="accepted"] {
+    background: #dcfce7;
+    /* verde claro */
+    color: #166534;
+    /* verde oscuro */
+    border-color: #16a34a;
+    /* borde verde */
+}
+
+
+/* Estado Rechazado */
+
+#mis-pedidos-screen .pedido-status-indicator[data-state="rejected"] {
+    background: #fee2e2;
+    /* rojo claro */
+    color: #991b1b;
+    /* rojo oscuro */
+    border-color: #b91c1c;
+    /* borde rojo */
+}
+
+
+/* Aún no se decide */
+
+#mis-pedidos-screen .pedido-status-indicator[data-state="pending"] {
+    background: #fef9c3;
+    /* amarillo suave */
+    color: #854d0e;
+    border-color: #eab308;
+}
+
+
+/* ====== TARJETAS DE PRODUCTOS EN PUESTOS (LAS DE ABAJO) ====== */
+
+
+/* ===== TARJETAS DE PRODUCTOS (Puestos, parte de abajo) ===== */
+
+#puestos-screen .product-card {
+    background: #3f5b3c;
+    /* verde de fondo */
+    border-radius: 1.25rem;
+    border: 3px solid #b47a18;
+    /* 🔸 marco dorado, como en la captura */
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+    padding: 1.2rem 1.3rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    /* texto alineado a la izquierda */
+    min-height: 260px;
+    /* 🔸 tarjeta más alta */
+}
+
+
+/* Recuadro de imagen grande ocupando casi todo el ancho */
+
+#puestos-screen .product-card-image {
+    width: 100%;
+    height: 150px;
+    /* 🔸 más grande (ajusta si quieres más) */
+    border-radius: 0.75rem;
+    background: #7b1a14;
+    /* rojo vino */
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0.4rem 0.6rem;
+    color: #fdf6e3;
+    /* texto claro IMAGEN_PRODUCTO */
+    font-size: 0.9rem;
+    margin-bottom: 1.1rem;
+    /* espacio hacia NOMBRE_PRODUCTO */
+}
+
+
+/* Nombre y precio como en tu ejemplo */
+
+#puestos-screen .product-card-name {
+    color: #fdf6e3;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+    font-size: 1rem;
+}
+
+#puestos-screen .product-card-price {
+    color: #fdf6e3;
+    font-size: 0.9rem;
+}
+
+
+/* Opcional: pequeño ajuste en móvil */
+
+@media (max-width: 768px) {
+    #puestos-screen .product-card {
+        min-height: 230px;
+    }
+    #puestos-screen .product-card-image {
+        height: 130px;
+    }
+}
+
+html {
+    overflow-y: scroll;
+    /* fuerza la barra vertical siempre */
+}
+
+
+/*responsividad*/
+
+
+/* ===========================
+   RESPONSIVE SIN ROMPER ESCRITORIO
+   =========================== */
+
+
+/* Móviles chicos: < 640px */
+
+@media (max-width: 639px) {
+    /* Un poco menos de margen lateral */
+    #puestos-screen main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    /* FEATURED: que la imagen y el texto se apilen verticalmente */
+    #puestos-screen .featured-card>.grid {
+        grid-template-columns: 1fr !important;
+        /* 1 columna */
+    }
+    #puestos-screen .featured-card>.grid>div:first-child {
+        height: 200px;
+        /* más bajita en cel */
+        margin-bottom: 1rem;
+    }
+    /* GRID DE PRODUCTOS: 1 tarjeta por fila */
+    #puestos-screen main>section:nth-of-type(2) {
+        display: grid;
+        grid-template-columns: 1fr;
+        /* 1 columna */
+        gap: 1rem;
+    }
+    #puestos-screen .product-card {
+        width: 100%;
+        min-height: auto;
+        /* deja que crezca según contenido */
+    }
+}
+
+
+/* Tablets: entre 640px y 1023px
+   (2 tarjetas por fila, featured sigue en 2 columnas) */
+
+@media (min-width: 640px) and (max-width: 1023px) {
+    /* Featured: mantenemos 2 columnas pero con un poco más de espacio */
+    #puestos-screen .featured-card>.grid {
+        grid-template-columns: 1.2fr 1fr;
+    }
+    /* Productos: 2 por fila, centrados, pero sin cambiar escritorio */
+    #puestos-screen main>section:nth-of-type(2) {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+}
+
+.pedido-status-indicator {
+    padding: 0.25rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    border: 2px solid #d4d4d4;
+    background: #e5e7eb;
+    color: #374151;
+}
+
+
+/* Aceptado */
+
+.pedido-status-indicator[data-status="accepted"] {
+    border-color: #16a34a;
+    background: #bbf7d0;
+    color: #166534;
+}
+
+
+/* Rechazado */
+
+.pedido-status-indicator[data-status="rejected"] {
+    border-color: #b91c1c;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* =====================================================
+   LAYOUT RESPONSIVO GLOBAL (movil primero)
+   ===================================================== */
+
+@media (max-width: 640px) {
+    /* --- HEADER + TABS --- */
+    .app-header {
+        padding-inline: 0.75rem;
+    }
+    .app-header .titulo-navidad {
+        font-size: 1.8rem;
+    }
+    .app-header-right {
+        gap: 0.35rem;
+    }
+    /* Tabs scrollables en horizontal si no caben */
+    #puestos-screen nav,
+    #publicar-screen nav,
+    #mis-publicaciones-screen nav,
+    #mis-pedidos-screen nav,
+    #ordenes-screen nav {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    #puestos-screen nav button,
+    #publicar-screen nav button,
+    #mis-publicaciones-screen nav button,
+    #mis-pedidos-screen nav button,
+    #ordenes-screen nav button {
+        flex: 0 0 auto;
+        font-size: 0.9rem;
+        padding-inline: 0.9rem;
+    }
+    /* Main con menos márgenes laterales */
+    #puestos-screen main,
+    #publicar-screen main,
+    #mis-publicaciones-screen main,
+    #mis-pedidos-screen main,
+    #ordenes-screen main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 1.5rem;
+    }
+    /* =====================================================
+     PESTAÑA PUESTOS
+     ===================================================== */
+    /* Featured: imagen arriba, texto abajo */
+    #puestos-screen .featured-card>.grid {
+        grid-template-columns: 1fr !important;
+        row-gap: 1rem;
+    }
+    #puestos-screen .featured-card>.grid>div:first-child {
+        height: 190px;
+        margin: 0.75rem 0.75rem 0 0.75rem;
+    }
+    /* Grid de productos: 1 tarjeta por fila */
+    #puestos-screen main>section:nth-of-type(2) {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    #puestos-screen .product-card {
+        width: 100%;
+        min-height: 220px;
+    }
+    #puestos-screen .product-card-image {
+        height: 130px;
+    }
+    /* =====================================================
+     PESTAÑA PUBLICAR
+     ===================================================== */
+    #publicar-screen .publicar-card {
+        width: 100%;
+        padding: 1.3rem 1.1rem;
+        border-radius: 1.2rem;
+    }
+    #publicar-screen .publicar-card .grid {
+        grid-template-columns: 1fr !important;
+        row-gap: 1.25rem;
+    }
+    /* Viewer de imagen arriba, más bajo en móvil */
+    #publicar-screen #product-image-viewer {
+        height: 260px !important;
+    }
+    /* Flechas del carrusel un poco más cerca del recuadro */
+    #publicar-screen #prev-image-btn {
+        left: -16px !important;
+        top: 45% !important;
+    }
+    #publicar-screen #next-image-btn {
+        right: -16px !important;
+        top: 45% !important;
+    }
+    /* Inputs ocupan todo el ancho cómodo */
+    #publicar-screen input,
+    #publicar-screen textarea {
+        font-size: 0.9rem;
+    }
+    /* Botón publicar ancho completo */
+    #publicar-screen .auth-primary-btn,
+    #publicar-screen button[type="button"],
+    #publicar-screen button[type="submit"] {
+        width: 100%;
+    }
+    /* =====================================================
+     MIS PUBLICACIONES
+     ===================================================== */
+    #mis-publicaciones-screen #publications-list {
+        width: 100%;
+        margin-inline: 0;
+    }
+    #mis-publicaciones-screen .publication-card {
+        width: 100%;
+        margin-inline: auto;
+        border-radius: 1rem;
+    }
+    /* Fila se apila en vertical: imagen arriba, texto debajo */
+    #mis-publicaciones-screen .publication-card>.flex {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    #mis-publicaciones-screen .pub-image-box {
+        width: 100%;
+        min-height: 130px;
+        border-right: 0;
+        border-bottom: 2px solid #7b1a14;
+    }
+    #mis-publicaciones-screen .pub-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    #mis-publicaciones-screen .pub-side {
+        align-items: flex-start;
+        min-width: 0;
+        width: 100%;
+    }
+    #mis-publicaciones-screen .pub-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    /* =====================================================
+     MIS PEDIDOS
+     ===================================================== */
+    #mis-pedidos-screen .pedido-row {
+        width: 100%;
+    }
+    #mis-pedidos-screen .pedido-row>.grid {
+        grid-template-columns: 1fr !important;
+    }
+    /* Imagen arriba ocupando todo el ancho */
+    #mis-pedidos-screen .pedido-row>.grid>div:first-child {
+        border-right: 0;
+        border-bottom: 2px solid #7b1a14;
+        min-height: 130px;
+    }
+    /* Columna derecha (estado + total + flecha + eliminar) debajo */
+    #mis-pedidos-screen .pedido-row .flex.flex-col.items-end {
+        align-items: flex-start;
+        margin-top: 0.5rem;
+        gap: 0.4rem;
+    }
+    #mis-pedidos-screen .pedido-status-badge {
+        margin-top: 0.25rem;
+    }
+    /* Botones flecha + eliminar más fáciles de tocar */
+    #mis-pedidos-screen .pedido-arrow-btn,
+    #mis-pedidos-screen .pedido-delete-btn {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+    /* Texto de detalle ya lo tienes estilizado, solo ajustamos margen */
+    #mis-pedidos-screen .pedido-details {
+        margin-inline: 0.5rem;
+    }
+    /* =====================================================
+     ÓRDENES
+     ===================================================== */
+    #ordenes-screen .order-row {
+        width: 100%;
+    }
+    #ordenes-screen .order-row>.grid {
+        grid-template-columns: 1fr !important;
+    }
+    /* Imagen arriba */
+    #ordenes-screen .order-row>.grid>div:first-child {
+        border-bottom: 2px solid #7b1a14;
+    }
+    /* Info central + side apilados */
+    #ordenes-screen .order-info-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+    }
+    #ordenes-screen .order-right,
+    #ordenes-screen .order-side {
+        align-items: flex-start;
+        min-width: 0;
+        width: 100%;
+    }
+    #ordenes-screen .order-status-group {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    #ordenes-screen .order-status-btn {
+        padding-inline: 0.8rem;
+        padding-block: 0.25rem;
+        font-size: 0.8rem;
+    }
+    /* Total + flecha en una sola línea pero más grande */
+    #ordenes-screen .order-arrow-btn {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+    /* Detalle desplegable */
+    #ordenes-screen .order-details {
+        margin-inline: 0.5rem;
+    }
+    /* =====================================================
+     MODALES (Ayuda + Login/Registro)
+     ===================================================== */
+    .help-card,
+    .auth-card {
+        width: 92vw;
+        padding: 1.25rem 1.1rem;
+    }
+    .auth-tabs {
+        flex-direction: row;
+    }
+    .auth-tab {
+        font-size: 0.85rem;
+    }
+}
+
+
+/* ===========================
+   ÓRDENES – VERSIÓN MÓVIL
+   =========================== */
+
+@media (max-width: 640px) {
+    /* La tarjeta se hace un poco más compacta */
+    #ordenes-screen .order-row {
+        padding-top: 0.6rem;
+        padding-bottom: 0.6rem;
+    }
+    /* Grid de la tarjeta: imagen arriba, texto en medio, lado derecho abajo */
+    #ordenes-screen .order-row>.grid {
+        grid-template-columns: 1fr;
+        row-gap: 0.4rem;
+    }
+    /* Bloque derecho (total + estado + flecha) en una fila compacta */
+    #ordenes-screen .order-side {
+        margin-left: 0;
+        margin-top: 0.4rem;
+        min-width: 0;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.4rem;
+    }
+    /* Total un poco más chico */
+    #ordenes-screen .order-total {
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+    /* Grupo de botones (Aceptado / Rechazado) más pequeños */
+    #ordenes-screen .order-status-group {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.25rem;
+    }
+    #ordenes-screen .order-status-btn {
+        padding: 0.12rem 0.5rem;
+        font-size: 0.7rem;
+        border-radius: 999px;
+    }
+    /* Flecha un poco más pequeña y pegada a la derecha */
+    #ordenes-screen .order-arrow-btn {
+        width: 1.9rem;
+        height: 1.9rem;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* Imagen del producto destacado – versión única */
+
+
+/* Reducimos el marco interno */
+
+#puestos-screen .featured-card::before {
+    inset: 0.35rem !important;
+    /* antes 0.75rem */
+    border-width: 2px !important;
+    border-radius: 1rem !important;
+}
+
+
+/* Ajustar texto para que no desborde */
+
+#puestos-screen .featured-card h3 {
+    font-size: 1.05rem !important;
+}
+
+#puestos-screen .featured-card p {
+    font-size: 0.9rem !important;
+}
+
+
+/* 2) La imagen destacada usa la MISMA distribución que las tarjetas de abajo */
+
+#puestos-screen .featured-card {
+    padding: 1.25rem;
+    /* marco uniforme por dentro */
+}
+
+#puestos-screen .featured-card>.grid {
+    gap: 1.25rem;
+    /* separación entre imagen y texto */
+}
+
+
+/* Igual que .product-card-image pero más grande */
+
+#puestos-screen .featured-card-image {
+    width: 100%;
+    height: 180px;
+    /* ajusta si la quieres más alta/baja */
+    background: #7b1a14;
+    /* mismo rojo que las tarjetas de abajo */
+    border-radius: 0.75rem;
+    padding: 0.6rem;
+    box-sizing: border-box;
+    color: #fdf6e3;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 0.9rem;
+}
+
+
+/* La destacada usa la MISMA distribución que las product-card,
+   solo cambiamos el color del fondo */
+
+
+/* Contenedor de la featured card */
+
+#puestos-screen .featured-card {
+    position: relative;
+    border-radius: 1.5rem;
+    border: 2px solid #c28b1a;
+    background: #f7f3d7;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25);
+    padding: 1.25rem;
+}
+
+#puestos-screen .featured-card>.grid {
+    gap: 1.25rem;
+}
+
+
+/* Igual que .product-card-image pero más grande */
+
+#puestos-screen .product-card-image,
+#puestos-screen .featured-card-image {
+    width: 100%;
+    border-radius: 0.75rem;
+    padding: 0.6rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 0.9rem;
+}
+
+
+/* Colores */
+
+#puestos-screen .product-card-image {
+    height: 150px;
+    background: #7b1a14;
+    color: #fdf6e3;
+}
+
+#puestos-screen .featured-card-image {
+    height: 180px;
+    /* un poco más alta si quieres */
+    background: #b47a18;
+    /* mostaza */
+    color: #fef9e7;
+}
+
+
+/* === ARREGLO FINAL: TARJETA DESTACADA CON LA MISMA DISTRIBUCIÓN
+      QUE LAS TARJETAS DE ABAJO ================================= */
+
+
+/* La tarjeta destacada tiene padding interno como .product-card */
+
+#puestos-screen .featured-card {
+    padding: 1.25rem !important;
+}
+
+
+/* Separación entre la imagen y el texto, como en las tarjetas verdes */
+
+#puestos-screen .featured-card>.grid {
+    gap: 1.25rem !important;
+    align-items: center;
+}
+
+
+/* Imagen destacada: mismo estilo de caja que .product-card-image */
+
+#puestos-screen .featured-card .featured-card-image {
+    width: 100%;
+    height: 180px;
+    /* ajusta si la quieres más alta/baja */
+    margin: 0 !important;
+    /* sin márgenes raros */
+    padding: 0.4rem 0.6rem !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0.75rem;
+    background: #b47a18;
+    /* mostaza del destacado */
+    color: #fdf6e3;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 0.9rem;
+    box-sizing: border-box;
+}
+
+
+/* === TARJETA DESTACADA (REHECHA DESDE CERO) === */
+
+#featured-card {
+    background: #faf6dd;
+    border: 4px solid #7b1a14;
+    /* rojo vino */
+    box-shadow: 0 0 0 3px #fdf6e3 inset;
+    /* doble borde crema */
+    border-radius: 1.2rem;
+    padding: 1.2rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#featured-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Imagen igual que las tarjetas de abajo, solo cambiando color */
+
+#featured-card .featured-card-image {
+    width: 100%;
+    height: 180px;
+    border-radius: 0.75rem;
+    background: #b47a18;
+    /* mostaza */
+    padding: 0.6rem;
+    color: #fdf6e3;
+    display: flex;
+    align-items: flex-start;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+
+/* Información */
+
+#featured-card .featured-card-info {
+    padding-inline: 0.3rem;
+}
+
+#featured-card .featured-card-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #7b1a14;
+    margin-bottom: 0.4rem;
+}
+
+#featured-card .featured-card-desc {
+    color: #3b2f1a;
+    font-size: 0.95rem;
+}

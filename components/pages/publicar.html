@@ -1,0 +1,250 @@
+<div id="publicar-screen" class="min-h-screen text-gray-900 publicar-theme">
+
+    <!-- NIEVE (overlay visual) -->
+    <div class="snow">
+        <span class="snowflake" style="left: 5%;  animation-duration: 7s;  animation-delay: 0s;">❄</span>
+        <span class="snowflake" style="left: 15%; animation-duration: 9s;  animation-delay: 1s;">❅</span>
+        <span class="snowflake" style="left: 25%; animation-duration: 8s;  animation-delay: 2.3s;">❆</span>
+        <span class="snowflake" style="left: 35%; animation-duration: 10s; animation-delay: 0.8s;">❄</span>
+        <span class="snowflake" style="left: 45%; animation-duration: 11s; animation-delay: 3s;">❅</span>
+        <span class="snowflake" style="left: 55%; animation-duration: 7.5s; animation-delay: 1.7s;">❆</span>
+        <span class="snowflake" style="left: 65%; animation-duration: 9.5s; animation-delay: 0.4s;">❄</span>
+        <span class="snowflake" style="left: 75%; animation-duration: 12s; animation-delay: 2.5s;">❅</span>
+        <span class="snowflake" style="left: 85%; animation-duration: 8.5s; animation-delay: 1.2s;">❆</span>
+        <span class="snowflake" style="left: 95%; animation-duration: 10.5s;animation-delay: 3.4s;">❄</span>
+    </div>
+
+    <!-- ====== HEADER + NAVBAR ====== -->
+    <header class="w-full app-header">
+        <div class="flex items-center justify-between px-6 py-4">
+            <div class="text-xl font-bold tracking-tight titulo-navidad">
+                Solidaridad
+            </div>
+
+            <div class="flex items-center gap-5 app-header-right">
+                <div class="text-right text-sm app-header-token">
+                    <p class="font-semibold leading-tight">Mi token</p>
+                    <p id="token" class="text-xs">----</p>
+
+                </div>
+
+
+                <button class="app-header-icon" onclick="openAuthModal()" title="Iniciar sesión / Registrarse">
+    👤
+  </button>
+                <button class="app-header-icon" onclick="openHelpModal()">?</button>
+
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Tabs -->
+    <nav class="flex border-t text-lg font-medium">
+        <button onclick="load_puestos()">
+                Puestos
+            </button>
+
+        <!-- TAB ACTIVO AQUÍ -->
+        <button class="tab-active" onclick="load_publicar()">
+                Publicar
+            </button>
+
+        <button class="ml-auto" onclick="load_mis_publicaciones()">
+                Mis publicaciones
+            </button>
+
+        <button onclick="load_mis_pedidos()">
+                Mis pedidos
+            </button>
+
+        <button onclick="load_ordenes()">
+                Órdenes
+            </button>
+    </nav>
+    </header>
+
+    <!-- ====== CONTENIDO ====== -->
+    <main class="px-6 py-8">
+        <div class="max-w-6xl mx-auto space-y-10">
+
+            <!-- Contenedor principal (recuadro grande) -->
+            <section class="publicar-card shadow-cm rounded-xl overflow-hidden">
+
+                <div class="grid grid-cols-1 md:grid-cols-2">
+
+                    <!-- ====== LADO IZQUIERDO: IMÁGENES ====== -->
+                    <div class="border-r flex flex-col">
+                        <!-- Área de imagen(es) -->
+                        <div class="flex-1 relative flex items-center justify-center bg-gray-50">
+                            <!-- Flecha izquierda -->
+                            <button id="prev-image-btn" class="arrow-btn" ...>
+
+                                ←
+                            </button>
+
+                            <!-- Viewer de imagen -->
+                            <div id="product-image-viewer" class="w-full h-full flex items-center justify-center">
+                                <span class="text-gray-500 tracking-wide text-xs md:text-sm">
+                                    IMAGEN(ES)–PRODUCTO
+                                </span>
+                            </div>
+
+                            <!-- Flecha derecha -->
+                            <button id="next-image-btn" class="arrow-btn" ...>
+
+                                →
+                            </button>
+                        </div>
+
+                        <!-- Botón agregar imagen -->
+                        <button id="btn-add-image" class="w-full border-t py-3 flex items-center justify-center gap-2 text-sm hover:bg-gray-50" type="button">
+                            ⬆
+                            <span>Agregar imagen</span>
+                        </button>
+
+                        <!-- Input file oculto -->
+                        <input id="product-images-input" type="file" accept="image/*" multiple class="hidden" />
+                    </div>
+
+                    <!-- ====== LADO DERECHO: FORMULARIO ====== -->
+                    <div class="p-6 md:p-8 space-y-4">
+
+                        <!-- Nombre + Precio -->
+                        <div class="grid grid-cols-4 gap-3 items-start">
+
+
+                            <!-- Nombre del producto -->
+                            <div class="col-span-2">
+                                <label class="block text-xs font-medium mb-1">
+                                    Nombre del producto
+                                </label>
+                                <input id="product-name" type="text" class="w-full border border-gray-600 px-3 py-2 text-sm rounded-sm focus:outline-none focus:ring-2 focus:ring-sky-400">
+                            </div>
+
+                            <!-- Precio -->
+                            <div class="flex flex-col">
+                                <label class="block text-xs font-medium mb-1">
+                                    Precio
+                                </label>
+
+                                <div class="flex">
+                                    <span class="inline-flex items-center px-2 border border-gray-600 border-r-0 text-sm">
+                                        $
+                                    </span>
+                                    <input id="product-price" type="number" min="0" class="w-full border border-gray-600 px-3 py-2 text-sm rounded-sm rounded-l-none focus:outline-none focus:ring-2 focus:ring-sky-400">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Disponibles -->
+                        <div class="grid grid-cols-3 gap-3 items-center">
+                            <div class="col-span-2">
+                                <label class="block text-xs font-medium mb-1">
+                                    Disponibles
+                                </label>
+                                <input id="product-stock" type="number" min="0" class="w-full border border-gray-600 px-3 py-2 text-sm rounded-sm focus:outline-none focus:ring-2 focus:ring-sky-400">
+                            </div>
+                        </div>
+
+                        <!-- Descripción -->
+                        <div>
+                            <label class="block text-xs font-medium mb-1">
+                                Descripción
+                            </label>
+                            <textarea id="product-description" rows="4" class="w-full border border-gray-600 px-3 py-2 text-sm rounded-sm resize-none focus:outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+                        </div>
+
+                        <!-- NOTAS EXACTAS DEL MOCKUP -->
+                        <p class="text-xs text-gray-700">
+                            * Considera mencionar que opciones hay, si se hace entrega en aulas, pago por transferencia o efectivo, tiempo de entrega, etc.
+                        </p>
+
+                        <!-- Botón Publicar -->
+                        <div class="flex justify-end pt-2">
+                            <button id="btn-publicar" class="px-5 py-2 border border-gray-800 rounded-sm text-sm font-semibold bg-black text-white hover:bg-gray-900 active:scale-95 transition" type="button">
+                                Publicar
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+        <!-- MODAL DE AYUDA -->
+        <div id="help-modal" class="help-modal hidden">
+            <div class="help-card">
+                <h2 class="help-title">Bienvenido</h2>
+                <p class="help-text">
+                    Bienvenido a la página, en este espacio podrás publicar tus productos a la venta para estas festividades, además de que podrás conocer los productos ofrecidos por nuestros compañeros estudiantes. Puedes iniciar sesión en el botón que está en la parte
+                    superior derecha (ícono de usuario) para gestionar tus publicaciones y pedidos.
+                </p>
+
+                <button class="help-close" onclick="closeHelpModal()">Cerrar</button>
+            </div>
+        </div>
+
+
+        <!-- MODAL LOGIN / REGISTRO -->
+        <div id="auth-modal" class="auth-modal hidden">
+            <div class="auth-card">
+                <!-- Header del modal -->
+                <div class="auth-card-header">
+                    <h2 class="auth-title">Bienvenido</h2>
+                    <button class="auth-close-btn" onclick="closeAuthModal()">✕</button>
+                </div>
+
+                <!-- Tabs -->
+                <div class="auth-tabs">
+                    <button id="auth-tab-login" class="auth-tab auth-tab-active" onclick="showAuthView('login')">
+        Iniciar sesión
+      </button>
+                    <button id="auth-tab-register" class="auth-tab" onclick="showAuthView('register')">
+        Registrarse
+      </button>
+                </div>
+
+                <!-- Vista: Iniciar sesión -->
+                <div id="auth-view-login" class="auth-view">
+                    <label class="auth-label">
+        Token
+        <input type="text" class="auth-input" placeholder="Ingresa tu token">
+      </label>
+
+                    <button class="auth-primary-btn" type="button">
+        Entrar
+      </button>
+                </div>
+
+                <!-- Vista: Registrarse -->
+                <div id="auth-view-register" class="auth-view hidden">
+
+                    <label class="auth-label">
+        Nombre
+        <input type="text" class="auth-input" placeholder="Tu nombre completo">
+    </label>
+
+                    <label class="auth-label">
+        Correo
+        <input type="email" class="auth-input" placeholder="tucorreo@ejemplo.com">
+    </label>
+
+                    <!-- Nuevo campo agregado -->
+                    <label class="auth-label">
+        Número de boleta
+        <input type="text" class="auth-input" placeholder="Tu número de boleta">
+    </label>
+
+                    <button class="auth-primary-btn" type="button">
+        Registrarme
+    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+
+
+    </main>
+</div>
